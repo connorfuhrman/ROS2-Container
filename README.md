@@ -14,3 +14,8 @@ sequence from C-a to C-^ because that is unbound in emacs.
 ## Misc. Packages
 The pkg_manifest file holds all packages added to the base container. 
 These include emacs and vim. 
+
+# License
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0, SPDX `LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for the full terms. 
